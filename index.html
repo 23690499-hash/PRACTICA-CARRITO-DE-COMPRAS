@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras - iPhone 16 Pro Max</title>
+    <link rel="stylesheet" href="carrito.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1> TechStore</h1> 
+            <nav>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">iPhone</a></li>
+                    <li><a href="#">Mac</a></li>
+                    <li><a href="#">iPad</a></li>
+                    <li><a href="#">Watch</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="producto">
+            <h2>iPhone 16 Pro Max</h2>
+            <p class="subtitulo">El futuro en tus manos</p>
+            
+            <div class="producto-contenido">
+                <div class="imagenes-producto">
+                    <div class="imagen-principal">
+                        <img id="imagen-grande" src="Iphone 16.jpg" alt="iPhone 16 Pro Max - Vista frontal">
+                    </div>
+                    
+                    <div class="miniaturas">
+                        <button class="miniatura activa" data-imagen="Iphone 16.jpg"> 
+                            <img src="Iphone 16.jpg" alt="Vista frontal">
+                            <span>Frente</span>
+                        </button>
+                        <button class="miniatura" data-imagen="lateral.jpg"> 
+                            <img src="lateral.jpg" alt="Vista lateral">
+                            <span>Lateral</span>
+                        </button>
+                        <button class="miniatura" data-imagen="trasera.jpg"> 
+                            <img src="trasera.jpg" alt="Vista trasera">
+                            <span>Trasera</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="detalles-producto">
+                    <div class="especificaciones-rapidas">
+                        <div class="espec-item">
+                            <span class="espec-icon">📱</span>
+                            <span>6.9" Super Retina XDR</span>
+                        </div>
+                        <div class="espec-item">
+                            <span class="espec-icon">🎥</span>
+                            <span>Cámara 48MP Pro</span>
+                        </div>
+                        <div class="espec-item">
+                            <span class="espec-icon">⚡</span>
+                            <span>Chip A18 Pro</span>
+                        </div>
+                        <div class="espec-item">
+                            <span class="espec-icon">🔋</span>
+                            <span>Hasta 30h video</span>
+                        </div>
+                    </div>
+                    
+                    <div class="precio-container">
+                        <p class="precio" id="precio-producto">$28,499.00 MXN</p>
+                        <button id="btn-resaltar-precio" class="btn-resaltar"> Resaltar Precio</button>
+                    </div>
+                    
+                    <div class="colores">
+                        <h4>Colores disponibles:</h4>
+                        <div class="colores-grid">
+                            <div class="color-option activo" data-color="Titanio Natural">
+                                <div class="color-circle" style="background-color: #8A8A8A;"></div>
+                                <span>Titanio Natural</span>
+                            </div>
+                            <div class="color-option" data-color="Titanio Azul">
+                                <div class="color-circle" style="background-color: #4A6FA5;"></div>
+                                <span>Titanio Azul</span>
+                            </div>
+                            <div class="color-option" data-color="Titanio Blanco">
+                                <div class="color-circle" style="background-color: #F0F0F0;"></div>
+                                <span>Titanio Blanco</span>
+                            </div>
+                            <div class="color-option" data-color="Titanio Negro">
+                                <div class="color-circle" style="background-color: #1A1A1A;"></div>
+                                <span>Titanio Negro</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="descripcion-container">
+                        <div class="descripcion-header">
+                            <h3>Descripción del Producto</h3>
+                            <div class="botones-descripcion">
+                                <button id="btn-mostrar-desc" class="btn-desc"> Mostrar</button> 
+                                <button id="btn-ocultar-desc" class="btn-desc"> Ocultar</button> 
+                            </div>
+                        </div>
+                        
+                        <div id="descripcion" class="descripcion">
+                            <p>El iPhone 16 Pro Max representa la máxima expresión de innovación Apple. Con diseño en titanio de calidad aeroespacial y el revolucionario chip A18 Pro, ofrece un rendimiento sin precedentes.</p>
+                            <ul>
+                                <li><strong>Pantalla:</strong> 6.9" Super Retina XDR ProMotion con Always-On</li>
+                                <li><strong>Procesador:</strong> Chip A18 Pro con Neural Engine de última generación</li>
+                                <li><strong>Memoria:</strong> 8GB RAM + 1TB Almacenamiento</li>
+                                <li><strong>Cámara:</strong> Sistema Pro de 48MP con sensor cuadrupel, zoom 5x</li>
+                                <li><strong>Batería:</strong> Hasta 30 horas de reproducción de video</li>
+                                <li><strong>Conectividad:</strong> 5G, Wi-Fi 6E, Bluetooth 5.3</li>
+                                <li><strong>Resistencia:</strong> IP68, Ceramic Shield, Titanio</li>
+                                <li><strong>Sistema:</strong> iOS 18 con nuevas funciones IA</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="acciones-producto">
+                        <button id="btn-agregar-carrito" class="btn-agregar">🛒 Agregar al Carrito</button>
+                        <button class="btn-comprar">💳 Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3> TechStore</h3> 
+                    <p>Tu tienda oficial de productos Apple. Autenticidad y calidad garantizada.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Garantía y Soporte</a></li>
+                        <li><a href="#">Política de Devoluciones</a></li>
+                        <li><a href="#">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📧 soporte@techstore.com</p>
+                    <p>📞 481-101-06-39-APPLE-TECH</p>
+                    <p>🕒 Lun-Vie: 9:00 - 18:00</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Métodos de Pago</h4>
+                    <div class="metodos-pago">
+                        <span>💳</span>
+                        <span>📱</span>
+                        <span>🏦</span>
+                        <span>🔗</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechStore. Todos los derechos reservados. | Desarrollado por: <span class="developer">Yaretzi Anel Rosas Gonzalez</span></p>
+                <p class="disclaimer">TechStore es un distribuidor autorizado de productos Apple. Apple y iPhone son marcas registradas de Apple Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>
